@@ -10,7 +10,6 @@ import "C"
 
 import (
 	"errors"
-	"runtime"
 	"unsafe"
 
 	"github.com/sixnineone/meui/platform"
@@ -92,5 +91,3 @@ func (shareSheet) File(ref platform.FileRef, text string) error {
 	// File sharing needs a document-picker-backed ref; not wired yet.
 	return errors.New("ios: file sharing is not implemented")
 }
-
-var _ = runtime.GOOS
