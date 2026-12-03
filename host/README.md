@@ -1,10 +1,10 @@
-# MeUI iOS host (in progress)
+# MeUI iOS host
 
-This is the Xcode/SDL3 host for running a MeUI scene on iOS. It is **in scope**
-but **not yet buildable or device-verified** in this repository: there is no
-macOS/Xcode on the development host, and the renderer still needs an iOS GL
-context path (the current `mobilegles` non-Android path uses EGL, while iOS
-provides EAGL/CGL through SDL).
+This is the Xcode/SDL3 host for running a MeUI scene on iOS.
+
+The Go c-archive and Xcode application build on GitHub Actions
+`macos-15-intel` with Xcode 16.4 and the iOS 18.5 SDK. The app has not been run
+on a device or simulator, and the platform bridge is still incomplete.
 
 The source here is the integration skeleton: a Go `c-archive` entry point,
 SDL3's `SDL_RunApp` boot path, XcodeGen project description, and a minimal mobile
@@ -37,13 +37,9 @@ SDL3 xcframework. The app's `main.m` calls `SDL_RunApp` with the Go-exported
 
 ## Known blockers
 
-1. **Renderer:** `mobilegles` must gain an iOS GL/EGL context path. SDL3 already
-   creates the window/context; the Go renderer needs to use the current context
-   instead of its EGL/desktop path.
-2. **SDL loading:** `mobilegles` currently `dlopen`s `libSDL3.so`; iOS needs
-   either a linked static SDL3 with `RTLD_DEFAULT` symbol lookup or a cgo SDL
-   adapter. The latter is the reliable option.
-3. **Platform bridge:** lifecycle, safe area, orientation, permissions, files,
+1. **Runtime verification:** the app builds but has not been launched. The iOS
+   SDL symbol lookup from the main program handle is unverified at runtime.
+2. **Platform bridge:** lifecycle, safe area, orientation, permissions, files,
    secure storage, connectivity, sharing, notifications, location, media,
    audio, deep links and accessibility still need Objective-C implementations
    matching `platform.App`. The Android adapter is the reference.
