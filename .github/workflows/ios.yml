@@ -44,6 +44,27 @@ jobs:
             echo "BUILD_STATUS=$?"
             ls -lh ../build/libmeui.a
           } >> "$LOG" 2>&1
+      - name: Build SDL3 xcframework
+        run: |
+          set -eux
+          cd "$RUNNER_TEMP"
+          curl -L -o sdl.tar.gz https://github.com/libsdl-org/SDL/releases/download/release-3.4.2/SDL3-3.4.2.tar.gz
+          tar xzf sdl.tar.gz
+          cd SDL3-3.4.2
+          xcodebuild -project Xcode/SDL/SDL.xcodeproj -scheme SDL3 -configuration Release -sdk iphoneos -arch arm64 -derivedDataPath "$RUNNER_TEMP/sdl-ios" CODE_SIGNING_ALLOWED=NO build
+          xcodebuild -project Xcode/SDL/SDL.xcodeproj -scheme SDL3 -configuration Release -sdk iphonesimulator -arch arm64 -derivedDataPath "$RUNNER_TEMP/sdl-sim" CODE_SIGNING_ALLOWED=NO build
+          mkdir -p "$GITHUB_WORKSPACE/host/Frameworks"
+          xcodebuild -create-xcframework \
+            -framework "$RUNNER_TEMP/sdl-ios/Build/Products/Release-iphoneos/SDL3.framework" \
+            -framework "$RUNNER_TEMP/sdl-sim/Build/Products/Release-iphonesimulator/SDL3.framework" \
+            -output "$GITHUB_WORKSPACE/host/Frameworks/SDL3.xcframework"
+      - name: Build Xcode host
+        run: |
+          set -eux
+          brew install xcodegen
+          cd host
+          xcodegen generate
+          xcodebuild -project MeUIHost.xcodeproj -scheme MeUIHost -sdk iphoneos -configuration Release CODE_SIGNING_ALLOWED=NO build
       - name: Publish failure log
         if: failure()
         run: |
