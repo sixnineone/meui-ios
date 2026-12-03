@@ -1,0 +1,45 @@
+name: MeUIHost
+options:
+  bundleIdPrefix: dev.meui
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: dev.meui.host
+    INFOPLIST_FILE: MeUIHost/Info.plist
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+targets:
+  MeUIHost:
+    type: application
+    platform: iOS
+    sources:
+      - path: MeUIHost
+    dependencies:
+      - framework: Frameworks/SDL3.xcframework
+        embed: true
+    settings:
+      base:
+        FRAMEWORK_SEARCH_PATHS:
+          - "$(inherited)"
+          - "$(SRCROOT)/Frameworks"
+        LIBRARY_SEARCH_PATHS:
+          - "$(inherited)"
+          - "$(SRCROOT)/build"
+        HEADER_SEARCH_PATHS:
+          - "$(inherited)"
+          - "$(SRCROOT)/build"
+        OTHER_LDFLAGS:
+          - "$(inherited)"
+          - "$(SRCROOT)/build/libmeui.a"
+          - "-framework"
+          - "SDL3"
+          - "-framework"
+          - "Security"
+          - "-lc++"
+    preBuildScripts:
+      - name: Build Go archive
+        script: |
+          set -e
+          "$SRCROOT/scripts/build-go.sh"
+        basedOnDependencyAnalysis: false

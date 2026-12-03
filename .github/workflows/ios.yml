@@ -1,0 +1,36 @@
+name: ios-build
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'host/**'
+      - '.github/workflows/ios.yml'
+
+jobs:
+  go-archive:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.25.x'
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_16.4.app
+      - name: Toolchain
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-path
+      - name: Build Go iOS archive
+        working-directory: host/go
+        run: |
+          set -eux
+          SDK="$(xcrun --sdk iphoneos --show-sdk-path)"
+          CC="$(xcrun --sdk iphoneos -f clang)"
+          mkdir -p ../build
+          CGO_ENABLED=1 GOOS=ios GOARCH=arm64 \
+            CC="$CC" \
+            CGO_CFLAGS="-isysroot $SDK -miphoneos-version-min=17.0" \
+            CGO_LDFLAGS="-isysroot $SDK -miphoneos-version-min=17.0" \
+            go build -buildmode=c-archive -o ../build/libmeui.a .
+          ls -lh ../build/libmeui.a
