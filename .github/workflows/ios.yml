@@ -27,24 +27,30 @@ jobs:
       - name: Build Go iOS archive
         working-directory: host/go
         run: |
-          set -eux
-          SDK="$(xcrun --sdk iphoneos --show-sdk-path)"
-          CC="$(xcrun --sdk iphoneos -f clang)"
-          mkdir -p ../build
-          CGO_ENABLED=1 GOOS=ios GOARCH=arm64 \
-            CC="$CC" \
-            CGO_CFLAGS="-isysroot $SDK -miphoneos-version-min=17.0" \
-            CGO_LDFLAGS="-isysroot $SDK -miphoneos-version-min=17.0" \
-            (go build -buildmode=c-archive -o ../build/libmeui.a . 2>&1 | tee build.log)
-          test -f ../build/libmeui.a
-          ls -lh ../build/libmeui.a
+          LOG="$GITHUB_WORKSPACE/ci.log"
+          : > "$LOG"
+          {
+            echo "pwd=$(pwd)"
+            echo "xcodebuild=$(xcodebuild -version 2>&1 | tr '\n' ' ')"
+            SDK="$(xcrun --sdk iphoneos --show-sdk-path 2>&1)" && echo "SDK=$SDK"
+            CC="$(xcrun --sdk iphoneos -f clang 2>&1)" && echo "CC=$CC"
+            go version
+            mkdir -p ../build
+            CGO_ENABLED=1 GOOS=ios GOARCH=arm64 \
+              CC="$CC" \
+              CGO_CFLAGS="-isysroot $SDK -miphoneos-version-min=17.0" \
+              CGO_LDFLAGS="-isysroot $SDK -miphoneos-version-min=17.0" \
+              go build -buildmode=c-archive -o ../build/libmeui.a .
+            echo "BUILD_STATUS=$?"
+            ls -lh ../build/libmeui.a
+          } >> "$LOG" 2>&1
       - name: Publish failure log
         if: failure()
         run: |
-          if [ -f host/go/build.log ]; then
+          if [ -f ci.log ]; then
             git config user.name "CI"
             git config user.email "ci@localhost"
-            git add -f host/go/build.log
+            git add -f ci.log
             git commit -m "ci: capture iOS build log [skip ci]" || true
             git push origin HEAD:main || true
           fi
