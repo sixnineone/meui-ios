@@ -7,6 +7,9 @@ on:
       - 'host/**'
       - '.github/workflows/ios.yml'
 
+permissions:
+  contents: write
+
 jobs:
   go-archive:
     runs-on: macos-15-intel
@@ -32,5 +35,16 @@ jobs:
             CC="$CC" \
             CGO_CFLAGS="-isysroot $SDK -miphoneos-version-min=17.0" \
             CGO_LDFLAGS="-isysroot $SDK -miphoneos-version-min=17.0" \
-            go build -buildmode=c-archive -o ../build/libmeui.a .
+            (go build -buildmode=c-archive -o ../build/libmeui.a . 2>&1 | tee build.log)
+          test -f ../build/libmeui.a
           ls -lh ../build/libmeui.a
+      - name: Publish failure log
+        if: failure()
+        run: |
+          if [ -f host/go/build.log ]; then
+            git config user.name "CI"
+            git config user.email "ci@localhost"
+            git add -f host/go/build.log
+            git commit -m "ci: capture iOS build log [skip ci]" || true
+            git push origin HEAD:main || true
+          fi
