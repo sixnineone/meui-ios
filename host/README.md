@@ -12,7 +12,7 @@ GitHub Actions builds all of this successfully:
 - `MeUIHost` for device and arm64 simulator;
 - arm64-only Release simulator app.
 
-The app installs and launches on the simulator. A pre-fix run crashed with
+The app installs on the simulator; a pre-fix launch started and then crashed with
 `There can only be one UIApplication instance`; `main.m` now defines
 `SDL_MAIN_HANDLED` before including `SDL_main.h`, and the project disables
 `ENABLE_DEBUG_DYLIB`/`ENABLE_PREVIEWS`. A post-fix launch is still pending
