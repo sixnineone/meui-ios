@@ -29,11 +29,11 @@ jobs:
           cd host
           xcodegen generate
           PLATFORM_NAME=iphonesimulator ./scripts/build-go.sh
-          xcodebuild -project MeUIHost.xcodeproj -scheme MeUIHost -sdk iphonesimulator -configuration Release -destination 'platform=iOS Simulator,name=iPhone 16' ARCHS=arm64 EXCLUDED_ARCHS=x86_64 ONLY_ACTIVE_ARCH=YES -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO build 2>&1 | tee ../sim-build.log
+          xcodebuild -project MeUIHost.xcodeproj -scheme MeUIHost -sdk iphonesimulator -configuration Release -destination 'generic/platform=iOS Simulator' ARCHS=arm64 EXCLUDED_ARCHS=x86_64 ONLY_ACTIVE_ARCH=YES -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO build 2>&1 | tee ../sim-build.log
       - name: Boot and launch
         run: |
           set -eux
-          DEVICE="$(xcrun simctl list devices available | grep -m1 'iPhone 16' | sed -E 's/.*\(([0-9A-F-]+)\).*/\1/')"
+          DEVICE="$(xcrun simctl list devices available | awk -F'[()]' '/iPhone/{print $2; exit}')"
           echo "DEVICE=$DEVICE"
           xcrun simctl boot "$DEVICE" || true
           xcrun simctl bootstatus "$DEVICE" -b
