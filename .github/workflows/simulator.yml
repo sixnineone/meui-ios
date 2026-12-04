@@ -46,6 +46,10 @@ jobs:
           cat sim-state.txt
           kill "$(cat sim.pid)" 2>/dev/null || true
           cat sim-run.log
+          if grep -q 'Terminating app\|Fatal error\|SIGABRT' sim-run.log; then
+            echo "simulator app crashed" >&2
+            exit 1
+          fi
       - name: Save results
         if: always()
         run: |
