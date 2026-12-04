@@ -40,7 +40,10 @@ jobs:
           APP="host/build/DerivedData/Build/Products/Release-iphonesimulator/MeUIHost.app"
           xcrun simctl install "$DEVICE" "$APP"
           ( xcrun simctl launch --console-pty "$DEVICE" dev.meui.host > sim-run.log 2>&1 & echo $! > sim.pid )
-          sleep 15
+          sleep 12
+          xcrun simctl io "$DEVICE" screenshot simulator.png
+          xcrun simctl spawn "$DEVICE" launchctl list | grep dev.meui.host > sim-state.txt || true
+          cat sim-state.txt
           kill "$(cat sim.pid)" 2>/dev/null || true
           cat sim-run.log
       - name: Save results
@@ -48,7 +51,7 @@ jobs:
         run: |
           git config user.name CI; git config user.email ci@localhost
           { echo "status=${{ job.status }}"; cat sim-build.log 2>/dev/null; cat sim-run.log 2>/dev/null; } > ci-sim.txt
-          git add -f ci-sim.txt
+          git add -f ci-sim.txt simulator.png sim-state.txt 2>/dev/null || true
           git commit -m "ci: iOS simulator result [skip ci]" || true
           git pull --rebase origin main || true
           git push origin HEAD:main || true
