@@ -69,7 +69,7 @@ jobs:
         run: |
           set -eux
           cd host
-          xcodebuild -project MeUIHost.xcodeproj -scheme MeUIHost -sdk iphonesimulator -configuration Debug -destination 'generic/platform=iOS Simulator' -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO build 2>&1 | tee ../simulator-build.log
+          xcodebuild -project MeUIHost.xcodeproj -scheme MeUIHost -sdk iphonesimulator -configuration Debug -destination 'platform=iOS Simulator,name=iPhone 16' ARCHS=arm64 ONLY_ACTIVE_ARCH=YES -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO build 2>&1 | tee ../simulator-build.log
       - name: Launch simulator app
         run: |
           set -eux
