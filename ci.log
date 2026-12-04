@@ -4,7 +4,7 @@ SDK=/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/
 CC=/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang
 go version go1.25.14 darwin/arm64
 BUILD_STATUS=0
--rw-r--r--  1 runner  staff    26M Dec  4 05:26 ../build/libmeui.a
+-rw-r--r--  1 runner  staff    26M Dec  4 06:08 ../build/libmeui.a
 Command line invocation:
     /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project MeUIHost.xcodeproj -scheme MeUIHost -sdk iphonesimulator -configuration Debug -destination "platform=iOS Simulator,name=iPhone 16" ARCHS=arm64 EXCLUDED_ARCHS=x86_64 ONLY_ACTIVE_ARCH=NO -arch arm64 -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO build
 
@@ -15,6 +15,6 @@ Build settings from command line:
     ONLY_ACTIVE_ARCH = NO
     SDKROOT = iphonesimulator26.5
 
-2026-12-04 05:28:08.791 xcodebuild[4693:16553] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
-2026-12-04 05:28:08.802 xcodebuild[4693:16553] Writing error result bundle to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/ResultBundle_2026-04-12_05-28-0008.xcresult
+2026-12-04 06:10:43.860 xcodebuild[4349:15708] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-04 06:10:43.876 xcodebuild[4349:15708] Writing error result bundle to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/ResultBundle_2026-04-12_06-10-0043.xcresult
 xcodebuild: error: destination implies architecture, architecture must not also be specified.
