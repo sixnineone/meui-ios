@@ -4,4 +4,1477 @@ SDK=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/
 CC=/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang
 go version go1.25.14 darwin/amd64
 BUILD_STATUS=0
--rw-r--r--  1 runner  staff    26M Dec  4 00:15 ../build/libmeui.a
+-rw-r--r--  1 runner  staff    26M Dec  4 00:30 ../build/libmeui.a
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild -project MeUIHost.xcodeproj -scheme MeUIHost -sdk iphonesimulator -configuration Debug -destination "generic/platform=iOS Simulator" -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator18.5
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'MeUIHost' in project 'MeUIHost' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -x objective-c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch x86_64 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -x objective-c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch x86_64 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -x c -c /dev/null
+
+Build description signature: 9563a7b78f30de2a4bdf7b1b5b0a857d
+Build description path: /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/XCBuildData/9563a7b78f30de2a4bdf7b1b5b0a857d.xcbuilddata
+CreateBuildDirectory /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products
+    cd /Users/runner/work/meui-ios/meui-ios/host/MeUIHost.xcodeproj
+    builtin-create-build-directory /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products
+
+CreateBuildDirectory /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex
+    cd /Users/runner/work/meui-ios/meui-ios/host/MeUIHost.xcodeproj
+    builtin-create-build-directory /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
+    cd /Users/runner/work/meui-ios/meui-ios/host/MeUIHost.xcodeproj
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost-3b9a46348c5559582bdf7981cef7ec64-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/meui-ios/meui-ios/host/MeUIHost.xcodeproj
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost-3b9a46348c5559582bdf7981cef7ec64-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/meui-ios/meui-ios/host/MeUIHost.xcodeproj
+    builtin-create-build-directory /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/meui-ios/meui-ios/host/MeUIHost.xcodeproj
+    builtin-create-build-directory /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+ProcessXCFramework /Users/runner/work/meui-ios/meui-ios/host/Frameworks/SDL3.xcframework /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator/SDL3.framework ios simulator
+    cd /Users/runner/work/meui-ios/meui-ios/host/MeUIHost.xcodeproj
+    builtin-process-xcframework --xcframework /Users/runner/work/meui-ios/meui-ios/host/Frameworks/SDL3.xcframework --platform ios --environment simulator --target-path /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Script-7387FAB3C258903AE33FD9C0.sh (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Script-7387FAB3C258903AE33FD9C0.sh
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+-target x86_64-apple-ios17.0-simulator '-std=gnu11' -fobjc-arc -fobjc-weak -fmodules -gmodules '-fmodules-cache-path=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/ModuleCache.noindex' -fpascal-strings -O0 -fno-common '-DDEBUG=1' '-DOBJC_OLD_DISPATCH_PROTOTYPES=0' -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -fasm-blocks -g '-fobjc-abi-version=2' -fobjc-legacy-dispatch -iquote /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-generated-files.hmap -I/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-own-target-headers.hmap -I/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-all-target-headers.hmap -iquote /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-project-headers.hmap -I/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator/include -I/Users/runner/work/meui-ios/meui-ios/host/build -I/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/DerivedSources-normal/x86_64 -I/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/DerivedSources/x86_64 -I/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/DerivedSources -F/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/meui-ios/meui-ios/host/Frameworks -FFrameworks
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIHost.LinkFileList (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIHost.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+-target arm64-apple-ios17.0-simulator '-std=gnu11' -fobjc-arc -fobjc-weak -fmodules -gmodules '-fmodules-cache-path=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/ModuleCache.noindex' -fpascal-strings -O0 -fno-common '-DDEBUG=1' '-DOBJC_OLD_DISPATCH_PROTOTYPES=0' -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -g '-fobjc-abi-version=2' -fobjc-legacy-dispatch -iquote /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-generated-files.hmap -I/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-own-target-headers.hmap -I/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-all-target-headers.hmap -iquote /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-project-headers.hmap -I/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator/include -I/Users/runner/work/meui-ios/meui-ios/host/build -I/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/DerivedSources-normal/arm64 -I/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/DerivedSources/arm64 -I/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/DerivedSources -F/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/meui-ios/meui-ios/host/Frameworks -FFrameworks
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIHost.LinkFileList (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIHost.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost.hmap (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost.hmap
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost.DependencyStaticMetadataFileList (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost.DependencyMetadataFileList (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-project-headers.hmap (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-own-target-headers.hmap (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-generated-files.hmap (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-all-target-headers.hmap (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-all-non-framework-target-headers.hmap (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-DebugDylibPath-normal-x86_64.txt (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-DebugDylibPath-normal-arm64.txt (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-DebugDylibInstallName-normal-x86_64.txt (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-DebugDylibInstallName-normal-arm64.txt (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    write-file /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-DebugDylibInstallName-normal-arm64.txt
+
+MkDir /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator/MeUIHost.app/Frameworks (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    /bin/mkdir -p /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator/MeUIHost.app/Frameworks
+
+MkDir /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator/MeUIHost.app (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    /bin/mkdir -p /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator/MeUIHost.app
+
+PhaseScriptExecution Build\ Go\ archive /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Script-7387FAB3C258903AE33FD9C0.sh (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    export ACTION\=build
+    export AD_HOC_CODE_SIGNING_ALLOWED\=YES
+    export AGGREGATE_TRACKED_DOMAINS\=YES
+    export ALLOW_BUILD_REQUEST_OVERRIDES\=NO
+    export ALLOW_TARGET_PLATFORM_SPECIALIZATION\=NO
+    export ALTERNATE_GROUP\=staff
+    export ALTERNATE_MODE\=u+w,go-w,a+rX
+    export ALTERNATE_OWNER\=runner
+    export ALTERNATIVE_DISTRIBUTION_WEB\=NO
+    export ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES\=NO
+    export ALWAYS_SEARCH_USER_PATHS\=NO
+    export ALWAYS_USE_SEPARATE_HEADERMAPS\=NO
+    export APPLICATION_EXTENSION_API_ONLY\=NO
+    export APPLY_RULES_IN_COPY_FILES\=NO
+    export APPLY_RULES_IN_COPY_HEADERS\=NO
+    export APP_SHORTCUTS_ENABLE_FLEXIBLE_MATCHING\=YES
+    export ARCHS\=arm64\ x86_64
+    export ARCHS_STANDARD\=arm64\ x86_64
+    export ARCHS_STANDARD_32_64_BIT\=arm64\ x86_64
+    export ARCHS_STANDARD_64_BIT\=arm64\ x86_64
+    export ARCHS_STANDARD_INCLUDING_64_BIT\=arm64\ x86_64
+    export ARCHS_UNIVERSAL_IPHONE_OS\=arm64\ x86_64
+    export ASSETCATALOG_COMPILER_APPICON_NAME\=AppIcon
+    export AUTOMATICALLY_MERGE_DEPENDENCIES\=NO
+    export AVAILABLE_PLATFORMS\=android\ appletvos\ appletvsimulator\ driverkit\ iphoneos\ iphonesimulator\ macosx\ qnx\ watchos\ watchsimulator\ xros\ xrsimulator
+    export BITCODE_GENERATION_MODE\=marker
+    export BUILD_ACTIVE_RESOURCES_ONLY\=NO
+    export BUILD_COMPONENTS\=headers\ build
+    export BUILD_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products
+    export BUILD_LIBRARY_FOR_DISTRIBUTION\=NO
+    export BUILD_ROOT\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products
+    export BUILD_STYLE\=
+    export BUILD_VARIANTS\=normal
+    export BUILT_PRODUCTS_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator
+    export BUNDLE_CONTENTS_FOLDER_PATH_deep\=Contents/
+    export BUNDLE_EXECUTABLE_FOLDER_NAME_deep\=MacOS
+    export BUNDLE_EXTENSIONS_FOLDER_PATH\=Extensions
+    export BUNDLE_FORMAT\=shallow
+    export BUNDLE_FRAMEWORKS_FOLDER_PATH\=Frameworks
+    export BUNDLE_PLUGINS_FOLDER_PATH\=PlugIns
+    export BUNDLE_PRIVATE_HEADERS_FOLDER_PATH\=PrivateHeaders
+    export BUNDLE_PUBLIC_HEADERS_FOLDER_PATH\=Headers
+    export CACHE_ROOT\=/var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode
+    export CCHROOT\=/var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode
+    export CHMOD\=/bin/chmod
+    export CHOWN\=/usr/sbin/chown
+    export CLANG_ANALYZER_NONNULL\=YES
+    export CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION\=YES_AGGRESSIVE
+    export CLANG_CACHE_FINE_GRAINED_OUTPUTS\=YES
+    export CLANG_CXX_LANGUAGE_STANDARD\=gnu++14
+    export CLANG_CXX_LIBRARY\=libc++
+    export CLANG_ENABLE_EXPLICIT_MODULES\=YES
+    export CLANG_ENABLE_MODULES\=YES
+    export CLANG_ENABLE_OBJC_ARC\=YES
+    export CLANG_ENABLE_OBJC_WEAK\=YES
+    export CLANG_MODULES_BUILD_SESSION_FILE\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/ModuleCache.noindex/Session.modulevalidation
+    export CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING\=YES
+    export CLANG_WARN_BOOL_CONVERSION\=YES
+    export CLANG_WARN_COMMA\=YES
+    export CLANG_WARN_CONSTANT_CONVERSION\=YES
+    export CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS\=YES
+    export CLANG_WARN_DIRECT_OBJC_ISA_USAGE\=YES_ERROR
+    export CLANG_WARN_DOCUMENTATION_COMMENTS\=YES
+    export CLANG_WARN_EMPTY_BODY\=YES
+    export CLANG_WARN_ENUM_CONVERSION\=YES
+    export CLANG_WARN_INFINITE_RECURSION\=YES
+    export CLANG_WARN_INT_CONVERSION\=YES
+    export CLANG_WARN_NON_LITERAL_NULL_CONVERSION\=YES
+    export CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF\=YES
+    export CLANG_WARN_OBJC_LITERAL_CONVERSION\=YES
+    export CLANG_WARN_OBJC_ROOT_CLASS\=YES_ERROR
+    export CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER\=YES
+    export CLANG_WARN_RANGE_LOOP_ANALYSIS\=YES
+    export CLANG_WARN_STRICT_PROTOTYPES\=YES
+    export CLANG_WARN_SUSPICIOUS_MOVE\=YES
+    export CLANG_WARN_UNGUARDED_AVAILABILITY\=YES_AGGRESSIVE
+    export CLANG_WARN_UNREACHABLE_CODE\=YES
+    export CLANG_WARN__DUPLICATE_METHOD_MATCH\=YES
+    export CLASS_FILE_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/JavaClasses
+    export CLEAN_PRECOMPS\=YES
+    export CLONE_HEADERS\=NO
+    export CODESIGNING_FOLDER_PATH\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator/MeUIHost.app
+    export CODE_SIGNING_ALLOWED\=NO
+    export CODE_SIGNING_REQUIRED\=YES
+    export CODE_SIGN_CONTEXT_CLASS\=XCiPhoneSimulatorCodeSignContext
+    export CODE_SIGN_IDENTITY\=iPhone\ Developer
+    export CODE_SIGN_INJECT_BASE_ENTITLEMENTS\=YES
+    export COLOR_DIAGNOSTICS\=NO
+    export COMBINE_HIDPI_IMAGES\=NO
+    export COMPILATION_CACHE_CAS_PATH\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/CompilationCache.noindex
+    export COMPILATION_CACHE_KEEP_CAS_DIRECTORY\=YES
+    export COMPILER_INDEX_STORE_ENABLE\=Default
+    export COMPOSITE_SDK_DIRS\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/CompositeSDKs
+    export COMPRESS_PNG_FILES\=YES
+    export CONFIGURATION\=Debug
+    export CONFIGURATION_BUILD_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator
+    export CONFIGURATION_TEMP_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator
+    export CONTENTS_FOLDER_PATH\=MeUIHost.app
+    export CONTENTS_FOLDER_PATH_SHALLOW_BUNDLE_NO\=MeUIHost.app/Contents
+    export CONTENTS_FOLDER_PATH_SHALLOW_BUNDLE_YES\=MeUIHost.app
+    export COPYING_PRESERVES_HFS_DATA\=NO
+    export COPY_HEADERS_RUN_UNIFDEF\=NO
+    export COPY_PHASE_STRIP\=NO
+    export CORRESPONDING_DEVICE_PLATFORM_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform
+    export CORRESPONDING_DEVICE_PLATFORM_NAME\=iphoneos
+    export CORRESPONDING_DEVICE_SDK_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk
+    export CORRESPONDING_DEVICE_SDK_NAME\=iphoneos18.5
+    export CP\=/bin/cp
+    export CREATE_INFOPLIST_SECTION_IN_BINARY\=NO
+    export CURRENT_ARCH\=undefined_arch
+    export CURRENT_VARIANT\=normal
+    export DEAD_CODE_STRIPPING\=YES
+    export DEBUGGING_SYMBOLS\=YES
+    export DEBUG_INFORMATION_FORMAT\=dwarf
+    export DEBUG_INFORMATION_VERSION\=compiler-default
+    export DEFAULT_COMPILER\=com.apple.compilers.llvm.clang.1_0
+    export DEFAULT_DEXT_INSTALL_PATH\=/System/Library/DriverExtensions
+    export DEFAULT_KEXT_INSTALL_PATH\=/System/Library/Extensions
+    export DEFINES_MODULE\=NO
+    export DEPLOYMENT_LOCATION\=NO
+    export DEPLOYMENT_POSTPROCESSING\=NO
+    export DEPLOYMENT_TARGET_SETTING_NAME\=IPHONEOS_DEPLOYMENT_TARGET
+    export DEPLOYMENT_TARGET_SUGGESTED_VALUES\=12.0\ 12.1\ 12.2\ 12.3\ 12.4\ 13.0\ 13.1\ 13.2\ 13.3\ 13.4\ 13.5\ 13.6\ 14.0\ 14.1\ 14.2\ 14.3\ 14.4\ 14.5\ 14.6\ 14.7\ 15.0\ 15.1\ 15.2\ 15.3\ 15.4\ 15.5\ 15.6\ 16.0\ 16.1\ 16.2\ 16.3\ 16.4\ 16.5\ 16.6\ 17.0\ 17.1\ 17.2\ 17.3\ 17.4\ 17.5\ 17.6\ 18.0\ 18.1\ 18.2\ 18.3\ 18.4\ 18.5
+    export DERIVED_FILES_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/DerivedSources
+    export DERIVED_FILE_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/DerivedSources
+    export DERIVED_SOURCES_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/DerivedSources
+    export DEVELOPER_APPLICATIONS_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Applications
+    export DEVELOPER_BIN_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/usr/bin
+    export DEVELOPER_DIR\=/Applications/Xcode_16.4.app/Contents/Developer
+    export DEVELOPER_FRAMEWORKS_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Library/Frameworks
+    export DEVELOPER_FRAMEWORKS_DIR_QUOTED\=/Applications/Xcode_16.4.app/Contents/Developer/Library/Frameworks
+    export DEVELOPER_LIBRARY_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Library
+    export DEVELOPER_SDK_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs
+    export DEVELOPER_TOOLS_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Tools
+    export DEVELOPER_USR_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/usr
+    export DEVELOPMENT_LANGUAGE\=en
+    export DIAGNOSE_MISSING_TARGET_DEPENDENCIES\=YES
+    export DIFF\=/usr/bin/diff
+    export DOCUMENTATION_FOLDER_PATH\=MeUIHost.app/en.lproj/Documentation
+    export DONT_GENERATE_INFOPLIST_FILE\=NO
+    export DSTROOT\=/tmp/MeUIHost.dst
+    export DT_TOOLCHAIN_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain
+    export DWARF_DSYM_FILE_NAME\=MeUIHost.app.dSYM
+    export DWARF_DSYM_FILE_SHOULD_ACCOMPANY_PRODUCT\=NO
+    export DWARF_DSYM_FOLDER_PATH\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator
+    export DYNAMIC_LIBRARY_EXTENSION\=dylib
+    export EAGER_COMPILATION_ALLOW_SCRIPTS\=NO
+    export EAGER_LINKING\=NO
+    export EFFECTIVE_PLATFORM_NAME\=-iphonesimulator
+    export EMBEDDED_CONTENT_CONTAINS_SWIFT\=NO
+    export EMBED_ASSET_PACKS_IN_PRODUCT_BUNDLE\=NO
+    export ENABLE_APP_SANDBOX\=NO
+    export ENABLE_BITCODE\=NO
+    export ENABLE_CODE_COVERAGE\=YES
+    export ENABLE_DEBUG_DYLIB\=YES
+    export ENABLE_DEFAULT_HEADER_SEARCH_PATHS\=YES
+    export ENABLE_DEFAULT_SEARCH_PATHS\=YES
+    export ENABLE_HARDENED_RUNTIME\=NO
+    export ENABLE_HEADER_DEPENDENCIES\=YES
+    export ENABLE_INCOMING_NETWORK_CONNECTIONS\=NO
+    export ENABLE_ON_DEMAND_RESOURCES\=YES
+    export ENABLE_OUTGOING_NETWORK_CONNECTIONS\=NO
+    export ENABLE_PREVIEWS\=NO
+    export ENABLE_RESOURCE_ACCESS_AUDIO_INPUT\=NO
+    export ENABLE_RESOURCE_ACCESS_BLUETOOTH\=NO
+    export ENABLE_RESOURCE_ACCESS_CALENDARS\=NO
+    export ENABLE_RESOURCE_ACCESS_CAMERA\=NO
+    export ENABLE_RESOURCE_ACCESS_CONTACTS\=NO
+    export ENABLE_RESOURCE_ACCESS_LOCATION\=NO
+    export ENABLE_RESOURCE_ACCESS_PRINTING\=NO
+    export ENABLE_RESOURCE_ACCESS_USB\=NO
+    export ENABLE_SDK_IMPORTS\=NO
+    export ENABLE_STRICT_OBJC_MSGSEND\=YES
+    export ENABLE_TESTABILITY\=YES
+    export ENABLE_TESTING_SEARCH_PATHS\=NO
+    export ENABLE_USER_SCRIPT_SANDBOXING\=NO
+    export ENABLE_XOJIT_PREVIEWS\=YES
+    export ENFORCE_VALID_ARCHS\=YES
+    export ENTITLEMENTS_ALLOWED\=NO
+    export ENTITLEMENTS_DESTINATION\=__entitlements
+    export ENTITLEMENTS_REQUIRED\=NO
+    export EXCLUDED_INSTALLSRC_SUBDIRECTORY_PATTERNS\=.DS_Store\ .svn\ .git\ .hg\ CVS
+    export EXCLUDED_RECURSIVE_SEARCH_PATH_SUBDIRECTORIES\=\*.nib\ \*.lproj\ \*.framework\ \*.gch\ \*.xcode\*\ \*.xcassets\ \(\*\)\ .DS_Store\ CVS\ .svn\ .git\ .hg\ \*.pbproj\ \*.pbxproj
+    export EXECUTABLES_FOLDER_PATH\=MeUIHost.app/Executables
+    export EXECUTABLE_BLANK_INJECTION_DYLIB_PATH\=MeUIHost.app/__preview.dylib
+    export EXECUTABLE_DEBUG_DYLIB_INSTALL_NAME\=@rpath/MeUIHost.debug.dylib
+    export EXECUTABLE_DEBUG_DYLIB_PATH\=MeUIHost.app/MeUIHost.debug.dylib
+    export EXECUTABLE_FOLDER_PATH\=MeUIHost.app
+    export EXECUTABLE_FOLDER_PATH_SHALLOW_BUNDLE_NO\=MeUIHost.app/MacOS
+    export EXECUTABLE_FOLDER_PATH_SHALLOW_BUNDLE_YES\=MeUIHost.app
+    export EXECUTABLE_NAME\=MeUIHost
+    export EXECUTABLE_PATH\=MeUIHost.app/MeUIHost
+    export EXTENSIONS_FOLDER_PATH\=MeUIHost.app/Extensions
+    export FILE_LIST\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects/LinkFileList
+    export FIXED_FILES_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/FixedFiles
+    export FRAMEWORKS_FOLDER_PATH\=MeUIHost.app/Frameworks
+    export FRAMEWORK_FLAG_PREFIX\=-framework
+    export FRAMEWORK_SEARCH_PATHS\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator\ \ /Users/runner/work/meui-ios/meui-ios/host/Frameworks\ \"Frameworks\"
+    export FRAMEWORK_VERSION\=A
+    export FULL_PRODUCT_NAME\=MeUIHost.app
+    export FUSE_BUILD_PHASES\=YES
+    export FUSE_BUILD_SCRIPT_PHASES\=NO
+    export GCC3_VERSION\=3.3
+    export GCC_C_LANGUAGE_STANDARD\=gnu11
+    export GCC_DYNAMIC_NO_PIC\=NO
+    export GCC_INLINES_ARE_PRIVATE_EXTERN\=YES
+    export GCC_NO_COMMON_BLOCKS\=YES
+    export GCC_OBJC_LEGACY_DISPATCH\=YES
+    export GCC_OPTIMIZATION_LEVEL\=0
+    export GCC_PFE_FILE_C_DIALECTS\=c\ objective-c\ c++\ objective-c++
+    export GCC_PREPROCESSOR_DEFINITIONS\=\ DEBUG\=1
+    export GCC_SYMBOLS_PRIVATE_EXTERN\=NO
+    export GCC_TREAT_WARNINGS_AS_ERRORS\=NO
+    export GCC_VERSION\=com.apple.compilers.llvm.clang.1_0
+    export GCC_VERSION_IDENTIFIER\=com_apple_compilers_llvm_clang_1_0
+    export GCC_WARN_64_TO_32_BIT_CONVERSION\=YES
+    export GCC_WARN_ABOUT_RETURN_TYPE\=YES_ERROR
+    export GCC_WARN_UNDECLARED_SELECTOR\=YES
+    export GCC_WARN_UNINITIALIZED_AUTOS\=YES_AGGRESSIVE
+    export GCC_WARN_UNUSED_FUNCTION\=YES
+    export GCC_WARN_UNUSED_VARIABLE\=YES
+    export GENERATED_MODULEMAP_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator
+    export GENERATE_INFOPLIST_FILE\=NO
+    export GENERATE_INTERMEDIATE_TEXT_BASED_STUBS\=YES
+    export GENERATE_MASTER_OBJECT_FILE\=NO
+    export GENERATE_PKGINFO_FILE\=YES
+    export GENERATE_PROFILING_CODE\=NO
+    export GENERATE_TEXT_BASED_STUBS\=NO
+    export GID\=20
+    export GROUP\=staff
+    export HEADERMAP_INCLUDES_FLAT_ENTRIES_FOR_TARGET_BEING_BUILT\=YES
+    export HEADERMAP_INCLUDES_FRAMEWORK_ENTRIES_FOR_ALL_PRODUCT_TYPES\=YES
+    export HEADERMAP_INCLUDES_FRAMEWORK_ENTRIES_FOR_TARGETS_NOT_BEING_BUILT\=YES
+    export HEADERMAP_INCLUDES_NONPUBLIC_NONPRIVATE_HEADERS\=YES
+    export HEADERMAP_INCLUDES_PROJECT_HEADERS\=YES
+    export HEADERMAP_USES_FRAMEWORK_PREFIX_ENTRIES\=YES
+    export HEADERMAP_USES_VFS\=NO
+    export HEADER_SEARCH_PATHS\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator/include\ \ /Users/runner/work/meui-ios/meui-ios/host/build
+    export HIDE_BITCODE_SYMBOLS\=YES
+    export HOME\=/Users/runner
+    export HOST_ARCH\=x86_64
+    export HOST_PLATFORM\=macosx
+    export ICONV\=/usr/bin/iconv
+    export IMPLICIT_DEPENDENCY_DOMAIN\=default
+    export INFOPLIST_ENABLE_CFBUNDLEICONS_MERGE\=YES
+    export INFOPLIST_EXPAND_BUILD_SETTINGS\=YES
+    export INFOPLIST_FILE\=MeUIHost/Info.plist
+    export INFOPLIST_OUTPUT_FORMAT\=binary
+    export INFOPLIST_PATH\=MeUIHost.app/Info.plist
+    export INFOPLIST_PREPROCESS\=NO
+    export INFOSTRINGS_PATH\=MeUIHost.app/en.lproj/InfoPlist.strings
+    export INLINE_PRIVATE_FRAMEWORKS\=NO
+    export INSTALLAPI_IGNORE_SKIP_INSTALL\=YES
+    export INSTALLHDRS_COPY_PHASE\=NO
+    export INSTALLHDRS_SCRIPT_PHASE\=NO
+    export INSTALL_DIR\=/tmp/MeUIHost.dst/Applications
+    export INSTALL_GROUP\=staff
+    export INSTALL_MODE_FLAG\=u+w,go-w,a+rX
+    export INSTALL_OWNER\=runner
+    export INSTALL_PATH\=/Applications
+    export INSTALL_ROOT\=/tmp/MeUIHost.dst
+    export IPHONEOS_DEPLOYMENT_TARGET\=17.0
+    export IS_UNOPTIMIZED_BUILD\=YES
+    export JAVAC_DEFAULT_FLAGS\=-J-Xms64m\ -J-XX:NewSize\=4M\ -J-Dfile.encoding\=UTF8
+    export JAVA_APP_STUB\=/System/Library/Frameworks/JavaVM.framework/Resources/MacOS/JavaApplicationStub
+    export JAVA_ARCHIVE_CLASSES\=YES
+    export JAVA_ARCHIVE_TYPE\=JAR
+    export JAVA_COMPILER\=/usr/bin/javac
+    export JAVA_FOLDER_PATH\=MeUIHost.app/Java
+    export JAVA_FRAMEWORK_RESOURCES_DIRS\=Resources
+    export JAVA_JAR_FLAGS\=cv
+    export JAVA_SOURCE_SUBDIR\=.
+    export JAVA_USE_DEPENDENCIES\=YES
+    export JAVA_ZIP_FLAGS\=-urg
+    export JIKES_DEFAULT_FLAGS\=+E\ +OLDCSO
+    export KEEP_PRIVATE_EXTERNS\=NO
+    export LD_DEPENDENCY_INFO_FILE\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/undefined_arch/MeUIHost_dependency_info.dat
+    export LD_EXPORT_SYMBOLS\=YES
+    export LD_GENERATE_MAP_FILE\=NO
+    export LD_MAP_FILE_PATH\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/MeUIHost-LinkMap-normal-undefined_arch.txt
+    export LD_NO_PIE\=NO
+    export LD_QUOTE_LINKER_ARGUMENTS_FOR_COMPILER_DRIVER\=YES
+    export LD_RUNPATH_SEARCH_PATHS\=\ @executable_path/Frameworks
+    export LD_RUNPATH_SEARCH_PATHS_YES\=@loader_path/../Frameworks
+    export LD_SHARED_CACHE_ELIGIBLE\=Automatic
+    export LD_WARN_DUPLICATE_LIBRARIES\=NO
+    export LD_WARN_UNUSED_DYLIBS\=NO
+    export LEGACY_DEVELOPER_DIR\=/Applications/Xcode_16.4.app/Contents/PlugIns/Xcode3Core.ideplugin/Contents/SharedSupport/Developer
+    export LEX\=lex
+    export LIBRARY_DEXT_INSTALL_PATH\=/Library/DriverExtensions
+    export LIBRARY_FLAG_NOSPACE\=YES
+    export LIBRARY_FLAG_PREFIX\=-l
+    export LIBRARY_KEXT_INSTALL_PATH\=/Library/Extensions
+    export LIBRARY_SEARCH_PATHS\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator\ \ /Users/runner/work/meui-ios/meui-ios/host/build
+    export LINKER_DISPLAYS_MANGLED_NAMES\=NO
+    export LINK_FILE_LIST_normal_arm64\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIHost.LinkFileList
+    export LINK_FILE_LIST_normal_x86_64\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIHost.LinkFileList
+    export LINK_OBJC_RUNTIME\=YES
+    export LINK_WITH_STANDARD_LIBRARIES\=YES
+    export LLVM_TARGET_TRIPLE_OS_VERSION\=ios17.0
+    export LLVM_TARGET_TRIPLE_SUFFIX\=-simulator
+    export LLVM_TARGET_TRIPLE_VENDOR\=apple
+    export LM_AUX_CONST_METADATA_LIST_PATH_normal_arm64\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIHost.SwiftConstValuesFileList
+    export LM_AUX_CONST_METADATA_LIST_PATH_normal_x86_64\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIHost.SwiftConstValuesFileList
+    export LOCALIZATION_EXPORT_SUPPORTED\=YES
+    export LOCALIZATION_PREFERS_STRING_CATALOGS\=NO
+    export LOCALIZED_RESOURCES_FOLDER_PATH\=MeUIHost.app/en.lproj
+    export LOCALIZED_STRING_MACRO_NAMES\=NSLocalizedString\ CFCopyLocalizedString
+    export LOCALIZED_STRING_SWIFTUI_SUPPORT\=YES
+    export LOCAL_ADMIN_APPS_DIR\=/Applications/Utilities
+    export LOCAL_APPS_DIR\=/Applications
+    export LOCAL_DEVELOPER_DIR\=/Library/Developer
+    export LOCAL_LIBRARY_DIR\=/Library
+    export LOCROOT\=/Users/runner/work/meui-ios/meui-ios/host
+    export LOCSYMROOT\=/Users/runner/work/meui-ios/meui-ios/host
+    export MACH_O_TYPE\=mh_execute
+    export MAC_OS_X_PRODUCT_BUILD_VERSION\=24G830
+    export MAC_OS_X_VERSION_ACTUAL\=150709
+    export MAC_OS_X_VERSION_MAJOR\=150000
+    export MAC_OS_X_VERSION_MINOR\=150700
+    export MAKE_MERGEABLE\=NO
+    export MERGEABLE_LIBRARY\=NO
+    export MERGED_BINARY_TYPE\=none
+    export MERGE_LINKED_LIBRARIES\=NO
+    export METAL_LIBRARY_FILE_BASE\=default
+    export METAL_LIBRARY_OUTPUT_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator/MeUIHost.app
+    export MODULES_FOLDER_PATH\=MeUIHost.app/Modules
+    export MODULE_CACHE_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/ModuleCache.noindex
+    export MTL_ENABLE_DEBUG_INFO\=INCLUDE_SOURCE
+    export MTL_FAST_MATH\=YES
+    export NATIVE_ARCH\=x86_64
+    export NATIVE_ARCH_32_BIT\=i386
+    export NATIVE_ARCH_64_BIT\=x86_64
+    export NATIVE_ARCH_ACTUAL\=x86_64
+    export NO_COMMON\=YES
+    export OBJC_ABI_VERSION\=2
+    export OBJECT_FILE_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects
+    export OBJECT_FILE_DIR_normal\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal
+    export OBJROOT\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex
+    export ONLY_ACTIVE_ARCH\=NO
+    export OS\=MACOS
+    export OSAC\=/usr/bin/osacompile
+    export OTHER_LDFLAGS\=\ /Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a\ -framework\ SDL3\ -framework\ Security\ -lc++
+    export PACKAGE_TYPE\=com.apple.package-type.wrapper.application
+    export PASCAL_STRINGS\=YES
+    export PATH\=/Applications/Xcode_16.4.app/Contents/SharedFrameworks/SwiftBuild.framework/Versions/A/PlugIns/SWBBuildService.bundle/Contents/PlugIns/SWBUniversalPlatformPlugin.bundle/Contents/Frameworks/SWBUniversalPlatform.framework/Resources:/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin:/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/bin:/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/libexec:/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/usr/bin:/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/usr/local/bin:/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/local/bin:/Applications/Xcode_16.4.app/Contents/Developer/usr/bin:/Applications/Xcode_16.4.app/Contents/Developer/usr/local/bin:/Users/runner/go/bin:/Users/runner/hostedtoolcache/go/1.25.14/x64/bin:/usr/local/lib/ruby/gems/3.3.0/bin:/usr/local/opt/ruby@3.3/bin:/usr/local/opt/pipx_bin:/Users/runner/.cargo/bin:/usr/local/opt/curl/bin:/usr/local/bin:/usr/local/sbin:/Users/runner/bin:/Users/runner/.yarn/bin:/Users/runner/Library/Android/sdk/tools:/Users/runner/Library/Android/sdk/platform-tools:/Library/Frameworks/Python.framework/Versions/Current/bin:/Library/Frameworks/Mono.framework/Versions/Current/Commands:/usr/bin:/bin:/usr/sbin:/sbin:/Users/runner/.dotnet/tools
+    export PATH_PREFIXES_EXCLUDED_FROM_HEADER_DEPENDENCIES\=/usr/include\ /usr/local/include\ /System/Library/Frameworks\ /System/Library/PrivateFrameworks\ /Applications/Xcode_16.4.app/Contents/Developer/Headers\ /Applications/Xcode_16.4.app/Contents/Developer/SDKs\ /Applications/Xcode_16.4.app/Contents/Developer/Platforms
+    export PBDEVELOPMENTPLIST_PATH\=MeUIHost.app/pbdevelopment.plist
+    export PER_ARCH_MODULE_FILE_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/undefined_arch
+    export PER_ARCH_OBJECT_FILE_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/undefined_arch
+    export PER_VARIANT_OBJECT_FILE_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal
+    export PKGINFO_FILE_PATH\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/PkgInfo
+    export PKGINFO_PATH\=MeUIHost.app/PkgInfo
+    export PLATFORM_DEVELOPER_APPLICATIONS_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Applications
+    export PLATFORM_DEVELOPER_BIN_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin
+    export PLATFORM_DEVELOPER_LIBRARY_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library
+    export PLATFORM_DEVELOPER_SDK_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs
+    export PLATFORM_DEVELOPER_TOOLS_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Tools
+    export PLATFORM_DEVELOPER_USR_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr
+    export PLATFORM_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform
+    export PLATFORM_DISPLAY_NAME\=iOS\ Simulator
+    export PLATFORM_FAMILY_NAME\=iOS
+    export PLATFORM_NAME\=iphonesimulator
+    export PLATFORM_PREFERRED_ARCH\=x86_64
+    export PLATFORM_PRODUCT_BUILD_VERSION\=22F76
+    export PLATFORM_REQUIRES_SWIFT_AUTOLINK_EXTRACT\=NO
+    export PLATFORM_REQUIRES_SWIFT_MODULEWRAP\=NO
+    export PLIST_FILE_OUTPUT_FORMAT\=binary
+    export PLUGINS_FOLDER_PATH\=MeUIHost.app/PlugIns
+    export PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR\=YES
+    export PRECOMP_DESTINATION_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/PrefixHeaders
+    export PRIVATE_HEADERS_FOLDER_PATH\=MeUIHost.app/PrivateHeaders
+    export PROCESSED_INFOPLIST_PATH\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/undefined_arch/Processed-Info.plist
+    export PRODUCT_BUNDLE_IDENTIFIER\=dev.meui.host
+    export PRODUCT_BUNDLE_PACKAGE_TYPE\=APPL
+    export PRODUCT_MODULE_NAME\=MeUIHost
+    export PRODUCT_NAME\=MeUIHost
+    export PRODUCT_SETTINGS_PATH\=/Users/runner/work/meui-ios/meui-ios/host/MeUIHost/Info.plist
+    export PRODUCT_TYPE\=com.apple.product-type.application
+    export PROFILING_CODE\=NO
+    export PROJECT\=MeUIHost
+    export PROJECT_DERIVED_FILE_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/DerivedSources
+    export PROJECT_DIR\=/Users/runner/work/meui-ios/meui-ios/host
+    export PROJECT_FILE_PATH\=/Users/runner/work/meui-ios/meui-ios/host/MeUIHost.xcodeproj
+    export PROJECT_GUID\=3b9a46348c5559582bdf7981cef7ec64
+    export PROJECT_NAME\=MeUIHost
+    export PROJECT_TEMP_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build
+    export PROJECT_TEMP_ROOT\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex
+    export PROVISIONING_PROFILE_REQUIRED\=NO
+    export PROVISIONING_PROFILE_REQUIRED_YES_YES\=YES
+    export PROVISIONING_PROFILE_SUPPORTED\=YES
+    export PUBLIC_HEADERS_FOLDER_PATH\=MeUIHost.app/Headers
+    export RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET\=15.0
+    export RECURSIVE_SEARCH_PATHS_FOLLOW_SYMLINKS\=YES
+    export REMOVE_CVS_FROM_RESOURCES\=YES
+    export REMOVE_GIT_FROM_RESOURCES\=YES
+    export REMOVE_HEADERS_FROM_EMBEDDED_BUNDLES\=YES
+    export REMOVE_HG_FROM_RESOURCES\=YES
+    export REMOVE_STATIC_EXECUTABLES_FROM_EMBEDDED_BUNDLES\=YES
+    export REMOVE_SVN_FROM_RESOURCES\=YES
+    export RESCHEDULE_INDEPENDENT_HEADERS_PHASES\=YES
+    export REZ_COLLECTOR_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/ResourceManagerResources
+    export REZ_OBJECTS_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/ResourceManagerResources/Objects
+    export REZ_SEARCH_PATHS\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator\ 
+    export SCAN_ALL_SOURCE_FILES_FOR_INCLUDES\=NO
+    export SCRIPTS_FOLDER_PATH\=MeUIHost.app/Scripts
+    export SCRIPT_INPUT_FILE_COUNT\=0
+    export SCRIPT_INPUT_FILE_LIST_COUNT\=0
+    export SCRIPT_OUTPUT_FILE_COUNT\=0
+    export SCRIPT_OUTPUT_FILE_LIST_COUNT\=0
+    export SDKROOT\=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk
+    export SDK_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk
+    export SDK_DIR_iphonesimulator\=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk
+    export SDK_DIR_iphonesimulator18_5\=/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk
+    export SDK_NAME\=iphonesimulator18.5
+    export SDK_NAMES\=iphonesimulator18.5
+    export SDK_PRODUCT_BUILD_VERSION\=22F76
+    export SDK_STAT_CACHE_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData
+    export SDK_STAT_CACHE_ENABLE\=YES
+    export SDK_STAT_CACHE_PATH\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
+    export SDK_VERSION\=18.5
+    export SDK_VERSION_ACTUAL\=180500
+    export SDK_VERSION_MAJOR\=180000
+    export SDK_VERSION_MINOR\=180500
+    export SED\=/usr/bin/sed
+    export SEPARATE_STRIP\=NO
+    export SEPARATE_SYMBOL_EDIT\=NO
+    export SET_DIR_MODE_OWNER_GROUP\=YES
+    export SET_FILE_MODE_OWNER_GROUP\=NO
+    export SHALLOW_BUNDLE\=YES
+    export SHALLOW_BUNDLE_TRIPLE\=ios-simulator
+    export SHALLOW_BUNDLE_ios_macabi\=NO
+    export SHALLOW_BUNDLE_macos\=NO
+    export SHARED_DERIVED_FILE_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator/DerivedSources
+    export SHARED_FRAMEWORKS_FOLDER_PATH\=MeUIHost.app/SharedFrameworks
+    export SHARED_PRECOMPS_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders
+    export SHARED_SUPPORT_FOLDER_PATH\=MeUIHost.app/SharedSupport
+    export SKIP_INSTALL\=NO
+    export SOURCE_ROOT\=/Users/runner/work/meui-ios/meui-ios/host
+    export SRCROOT\=/Users/runner/work/meui-ios/meui-ios/host
+    export STRINGSDATA_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/undefined_arch
+    export STRINGSDATA_ROOT\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build
+    export STRINGS_FILE_INFOPLIST_RENAME\=YES
+    export STRINGS_FILE_OUTPUT_ENCODING\=binary
+    export STRIP_BITCODE_FROM_COPIED_FILES\=NO
+    export STRIP_INSTALLED_PRODUCT\=NO
+    export STRIP_STYLE\=all
+    export STRIP_SWIFT_SYMBOLS\=YES
+    export SUPPORTED_DEVICE_FAMILIES\=1,2
+    export SUPPORTED_PLATFORMS\=iphoneos\ iphonesimulator
+    export SUPPORTS_MACCATALYST\=NO
+    export SUPPORTS_ON_DEMAND_RESOURCES\=YES
+    export SUPPORTS_TEXT_BASED_API\=NO
+    export SUPPRESS_WARNINGS\=NO
+    export SWIFT_ACTIVE_COMPILATION_CONDITIONS\=DEBUG
+    export SWIFT_EMIT_LOC_STRINGS\=NO
+    export SWIFT_OPTIMIZATION_LEVEL\=-Onone
+    export SWIFT_PLATFORM_TARGET_PREFIX\=ios
+    export SWIFT_RESPONSE_FILE_PATH_normal_arm64\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIHost.SwiftFileList
+    export SWIFT_RESPONSE_FILE_PATH_normal_x86_64\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIHost.SwiftFileList
+    export SWIFT_VERSION\=5.0
+    export SYMROOT\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products
+    export SYSTEM_ADMIN_APPS_DIR\=/Applications/Utilities
+    export SYSTEM_APPS_DIR\=/Applications
+    export SYSTEM_CORE_SERVICES_DIR\=/System/Library/CoreServices
+    export SYSTEM_DEMOS_DIR\=/Applications/Extras
+    export SYSTEM_DEVELOPER_APPS_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Applications
+    export SYSTEM_DEVELOPER_BIN_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/usr/bin
+    export SYSTEM_DEVELOPER_DEMOS_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Applications/Utilities/Built\ Examples
+    export SYSTEM_DEVELOPER_DIR\=/Applications/Xcode_16.4.app/Contents/Developer
+    export SYSTEM_DEVELOPER_DOC_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/ADC\ Reference\ Library
+    export SYSTEM_DEVELOPER_GRAPHICS_TOOLS_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Applications/Graphics\ Tools
+    export SYSTEM_DEVELOPER_JAVA_TOOLS_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Applications/Java\ Tools
+    export SYSTEM_DEVELOPER_PERFORMANCE_TOOLS_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Applications/Performance\ Tools
+    export SYSTEM_DEVELOPER_RELEASENOTES_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/ADC\ Reference\ Library/releasenotes
+    export SYSTEM_DEVELOPER_TOOLS\=/Applications/Xcode_16.4.app/Contents/Developer/Tools
+    export SYSTEM_DEVELOPER_TOOLS_DOC_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/ADC\ Reference\ Library/documentation/DeveloperTools
+    export SYSTEM_DEVELOPER_TOOLS_RELEASENOTES_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/ADC\ Reference\ Library/releasenotes/DeveloperTools
+    export SYSTEM_DEVELOPER_USR_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/usr
+    export SYSTEM_DEVELOPER_UTILITIES_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Applications/Utilities
+    export SYSTEM_DEXT_INSTALL_PATH\=/System/Library/DriverExtensions
+    export SYSTEM_DOCUMENTATION_DIR\=/Library/Documentation
+    export SYSTEM_EXTENSIONS_FOLDER_PATH\=MeUIHost.app/SystemExtensions
+    export SYSTEM_EXTENSIONS_FOLDER_PATH_SHALLOW_BUNDLE_NO\=MeUIHost.app/Library/SystemExtensions
+    export SYSTEM_EXTENSIONS_FOLDER_PATH_SHALLOW_BUNDLE_YES\=MeUIHost.app/SystemExtensions
+    export SYSTEM_KEXT_INSTALL_PATH\=/System/Library/Extensions
+    export SYSTEM_LIBRARY_DIR\=/System/Library
+    export TAPI_DEMANGLE\=YES
+    export TAPI_ENABLE_PROJECT_HEADERS\=NO
+    export TAPI_LANGUAGE\=objective-c
+    export TAPI_LANGUAGE_STANDARD\=compiler-default
+    export TAPI_USE_SRCROOT\=YES
+    export TAPI_VERIFY_MODE\=Pedantic
+    export TARGETED_DEVICE_FAMILY\=1,2
+    export TARGETNAME\=MeUIHost
+    export TARGET_BUILD_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator
+    export TARGET_NAME\=MeUIHost
+    export TARGET_TEMP_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build
+    export TEMP_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build
+    export TEMP_FILES_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build
+    export TEMP_FILE_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build
+    export TEMP_ROOT\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex
+    export TEMP_SANDBOX_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/TemporaryTaskSandboxes
+    export TEST_FRAMEWORK_SEARCH_PATHS\=\ /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks\ /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks
+    export TEST_LIBRARY_SEARCH_PATHS\=\ /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib
+    export TOOLCHAINS\=com.apple.dt.toolchain.XcodeDefault
+    export TOOLCHAIN_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain
+    export TREAT_MISSING_BASELINES_AS_TEST_FAILURES\=NO
+    export TREAT_MISSING_SCRIPT_PHASE_OUTPUTS_AS_ERRORS\=NO
+    export UID\=501
+    export UNINSTALLED_PRODUCTS_DIR\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/UninstalledProducts
+    export UNLOCALIZED_RESOURCES_FOLDER_PATH\=MeUIHost.app
+    export UNLOCALIZED_RESOURCES_FOLDER_PATH_SHALLOW_BUNDLE_NO\=MeUIHost.app/Resources
+    export UNLOCALIZED_RESOURCES_FOLDER_PATH_SHALLOW_BUNDLE_YES\=MeUIHost.app
+    export UNSTRIPPED_PRODUCT\=NO
+    export USER\=runner
+    export USER_APPS_DIR\=/Users/runner/Applications
+    export USER_LIBRARY_DIR\=/Users/runner/Library
+    export USE_DYNAMIC_NO_PIC\=YES
+    export USE_HEADERMAP\=YES
+    export USE_HEADER_SYMLINKS\=NO
+    export VALIDATE_DEVELOPMENT_ASSET_PATHS\=YES_ERROR
+    export VALIDATE_PRODUCT\=NO
+    export VALID_ARCHS\=arm64\ arm64e\ x86_64
+    export VERBOSE_PBXCP\=NO
+    export VERSIONPLIST_PATH\=MeUIHost.app/version.plist
+    export VERSION_INFO_BUILDER\=runner
+    export VERSION_INFO_FILE\=MeUIHost_vers.c
+    export VERSION_INFO_STRING\=\"@\(\#\)PROGRAM:MeUIHost\ \ PROJECT:MeUIHost-\"
+    export WORKSPACE_DIR\=/Users/runner/work/meui-ios/meui-ios/host/MeUIHost.xcodeproj
+    export WRAPPER_EXTENSION\=app
+    export WRAPPER_NAME\=MeUIHost.app
+    export WRAPPER_SUFFIX\=.app
+    export WRAP_ASSET_PACKS_IN_SEPARATE_DIRECTORIES\=NO
+    export XCODE_APP_SUPPORT_DIR\=/Applications/Xcode_16.4.app/Contents/Developer/Library/Xcode
+    export XCODE_PRODUCT_BUILD_VERSION\=16F6
+    export XCODE_VERSION_ACTUAL\=1640
+    export XCODE_VERSION_MAJOR\=1600
+    export XCODE_VERSION_MINOR\=1640
+    export XPCSERVICES_FOLDER_PATH\=MeUIHost.app/XPCServices
+    export YACC\=yacc
+    export _DISCOVER_COMMAND_LINE_LINKER_INPUTS\=YES
+    export _DISCOVER_COMMAND_LINE_LINKER_INPUTS_INCLUDE_WL\=YES
+    export _WRAPPER_CONTENTS_DIR_SHALLOW_BUNDLE_NO\=/Contents
+    export _WRAPPER_PARENT_PATH_SHALLOW_BUNDLE_NO\=/..
+    export _WRAPPER_RESOURCES_DIR_SHALLOW_BUNDLE_NO\=/Resources
+    export __DIAGNOSE_DEPRECATED_ARCHS\=YES
+    export __IS_NOT_MACOS\=YES
+    export __IS_NOT_MACOS_macosx\=NO
+    export __IS_NOT_SIMULATOR\=NO
+    export __IS_NOT_SIMULATOR_simulator\=NO
+    export arch\=undefined_arch
+    export variant\=normal
+    /bin/sh -c /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Script-7387FAB3C258903AE33FD9C0.sh
+
+ScanDependencies /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/main.o /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/main.m normal x86_64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    
+    Using response file: /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/main.o.scan -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Index.noindex/DataStore @/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/main.d --serialize-diagnostics /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/main.dia -c /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/main.m -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/main.o -index-unit-output-path /MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/main.o
+
+ScanDependencies /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIBridge.o /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/MeUIBridge.m normal x86_64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    
+    Using response file: /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIBridge.o.scan -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Index.noindex/DataStore @/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIBridge.d --serialize-diagnostics /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIBridge.dia -c /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/MeUIBridge.m -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIBridge.o -index-unit-output-path /MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIBridge.o
+
+Ld /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/Binary/__preview.dylib normal arm64 (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator -L/Users/runner/work/meui-ios/meui-ios/host/build -F/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/meui-ios/meui-ios/host/Frameworks -FFrameworks -install_name @rpath/MeUIHost.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIHost_dependency_info.dat -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/Binary/__preview.dylib
+
+Ld /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/Binary/__preview.dylib normal x86_64 (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator -L/Users/runner/work/meui-ios/meui-ios/host/build -F/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/meui-ios/meui-ios/host/Frameworks -FFrameworks -install_name @rpath/MeUIHost.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIHost_dependency_info.dat -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/Binary/__preview.dylib
+
+ScanDependencies /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/main.o /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/main.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    
+    Using response file: /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/main.o.scan -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Index.noindex/DataStore @/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/main.d --serialize-diagnostics /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/main.dia -c /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/main.m -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/main.o -index-unit-output-path /MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/main.o
+
+ScanDependencies /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIBridge.o /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/MeUIBridge.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    
+    Using response file: /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIBridge.o.scan -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Index.noindex/DataStore @/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIBridge.d --serialize-diagnostics /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIBridge.dia -c /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/MeUIBridge.m -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIBridge.o -index-unit-output-path /MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIBridge.o
+
+CreateUniversalBinary /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator/MeUIHost.app/__preview.dylib normal arm64\ x86_64 (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/Binary/__preview.dylib /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/Binary/__preview.dylib -output /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator/MeUIHost.app/__preview.dylib
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrauth-5IOGMAN2X1L2A8MNZ2VVT0IQ2.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrauth-5IOGMAN2X1L2A8MNZ2VVT0IQ2.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-CZ4YYNHXP21MJSQKKRPX84BJ4.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-CZ4YYNHXP21MJSQKKRPX84BJ4.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-6GMI8IAV57W9JWBVUIR9X531W.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-6GMI8IAV57W9JWBVUIR9X531W.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrauth-76ROY86L6U6PH1EVKX7ZGDWQW.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrauth-76ROY86L6U6PH1EVKX7ZGDWQW.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_float-A56SOPNUI09ZOJU9UNJB7CBDU.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_float-A56SOPNUI09ZOJU9UNJB7CBDU.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability_internal-7SVMDUQK7SOZU90GEEZMT4F9J.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability_internal-7SVMDUQK7SOZU90GEEZMT4F9J.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-DKYXGCDNA8NL3JMHLN4ASHJ5Q.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-DKYXGCDNA8NL3JMHLN4ASHJ5Q.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/TargetConditionals-8W795ZZSKMYZTMHJB7UXCB19G.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/TargetConditionals-8W795ZZSKMYZTMHJB7UXCB19G.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/TargetConditionals-1OWN640QT301S66SRBD5EW1JV.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/TargetConditionals-1OWN640QT301S66SRBD5EW1JV.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_iso646-4YJ2B5ECDY3JB33OVA59CCW24.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_iso646-4YJ2B5ECDY3JB33OVA59CCW24.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-86Z2RYA6XRXV4OGDRY5VQRJS2.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-86Z2RYA6XRXV4OGDRY5VQRJS2.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability-28H6EYNYC2OCTIBL6JCNCQ885.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability-28H6EYNYC2OCTIBL6JCNCQ885.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_fenv-CJGDZ401TCIAWXA3EBP0UZNAC.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_fenv-CJGDZ401TCIAWXA3EBP0UZNAC.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_float-5O1V3P8Z03R2IA30CXL2RDCIW.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_float-5O1V3P8Z03R2IA30CXL2RDCIW.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability_internal-EVDW8CDPNKRT8AX6JDQSPXPI3.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability_internal-EVDW8CDPNKRT8AX6JDQSPXPI3.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_fenv-C724P7HBM7KNSKPXWJI8580BQ.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_fenv-C724P7HBM7KNSKPXWJI8580BQ.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_float-8WJN8MG5I8BBAKKLXSQSTMR57.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_float-8WJN8MG5I8BBAKKLXSQSTMR57.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-9GTD0E04ZKAHJEJXZGQBJ6NQX.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-9GTD0E04ZKAHJEJXZGQBJ6NQX.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-D6D1TSPUWSH122J40LVD7YQZC.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-D6D1TSPUWSH122J40LVD7YQZC.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-3INPA2UK3UR17901FZ3D81R0N.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-3INPA2UK3UR17901FZ3D81R0N.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-AC82QNUWZW16TGN1TT1GRWKYD.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-AC82QNUWZW16TGN1TT1GRWKYD.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/AvailabilityMacros-BK34NMMBXLE65UX6REL59C1UL.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/AvailabilityMacros-BK34NMMBXLE65UX6REL59C1UL.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_float-46S8EK6NM5B7DRLTZCRQC1SYR.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_float-46S8EK6NM5B7DRLTZCRQC1SYR.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_iso646-E1FFBHB4HP5WXN3CGLVL4SKH1.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_iso646-E1FFBHB4HP5WXN3CGLVL4SKH1.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability-BO3ZJIKW1GF66CAA9C9FVM3Z3.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability-BO3ZJIKW1GF66CAA9C9FVM3Z3.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/DarwinFoundation-DHXI1ZMXRV3B2ADSUJ1A3EVB3.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/DarwinFoundation-DHXI1ZMXRV3B2ADSUJ1A3EVB3.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/AvailabilityMacros-ELSZY42NKH1O2O0HV7RGOFHFV.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/AvailabilityMacros-ELSZY42NKH1O2O0HV7RGOFHFV.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/DarwinFoundation-7L7IPBF75JMGQRLRYQ87PZCYY.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/DarwinFoundation-7L7IPBF75JMGQRLRYQ87PZCYY.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_useconds_t-9VADCFPUEECNVZ5E9FXDTXCAM.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_useconds_t-9VADCFPUEECNVZ5E9FXDTXCAM.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/netinet_in-F183YIVWC7YDSRFGH71ECPAB7.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/netinet_in-F183YIVWC7YDSRFGH71ECPAB7.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/runetype-AVDFMCS9FJ30CIGKQMM5W0NTJ.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/runetype-AVDFMCS9FJ30CIGKQMM5W0NTJ.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/mach-49ESRH28XEM5ZAPYRRUM4MMPE.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/mach-49ESRH28XEM5ZAPYRRUM4MMPE.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_setjmp-C9YDSXFW3R62YISC4G6G55BLP.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_setjmp-C9YDSXFW3R62YISC4G6G55BLP.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_errno-77NZNZNKY6PQ8GZ8LN5JSBMFQ.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_errno-77NZNZNKY6PQ8GZ8LN5JSBMFQ.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_time-2C7II7QXMMEN0LVKPHGD28N1W.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_time-2C7II7QXMMEN0LVKPHGD28N1W.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_limits-9MOWU2JLDIY53PJG3R1OUED92.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_limits-9MOWU2JLDIY53PJG3R1OUED92.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/mach-7EHHUFRKNT0R2BYBF1YUHS9Q6.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/mach-7EHHUFRKNT0R2BYBF1YUHS9Q6.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdint-DVZ4JPSHH45GPE8XGN8PFO8YT.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdint-DVZ4JPSHH45GPE8XGN8PFO8YT.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/netinet_in-24HXKXKRDKEAUA30WS13YGEWH.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/netinet_in-24HXKXKRDKEAUA30WS13YGEWH.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_strings-E328AZK4ZSFGMN4JZQY6QR13K.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_strings-E328AZK4ZSFGMN4JZQY6QR13K.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_sys_select-6R0FB5QVFQHCLVHYG1G03U8G8.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_sys_select-6R0FB5QVFQHCLVHYG1G03U8G8.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_useconds_t-8TOZ47451J0ADNI5DQ0Y69KLL.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_useconds_t-8TOZ47451J0ADNI5DQ0Y69KLL.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_assert-6OW6PKMPEA2ZUEJ2KMQDWMLNJ.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_assert-6OW6PKMPEA2ZUEJ2KMQDWMLNJ.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-339DHTLSDUIN7ZY8AE2AMZG3P.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-339DHTLSDUIN7ZY8AE2AMZG3P.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_strings-8A9IY8B1W1CN5GXWOMZIF3BRY.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_strings-8A9IY8B1W1CN5GXWOMZIF3BRY.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_ctype-AK8VYY4Q8FOCZ6O79ODD33QDI.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_ctype-AK8VYY4Q8FOCZ6O79ODD33QDI.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/alloca-DVHOFT7DZGGP786SSJ8OARRAU.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/alloca-DVHOFT7DZGGP786SSJ8OARRAU.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_math-171X7DCT3O64KO2KGIQSWHC9A.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_math-171X7DCT3O64KO2KGIQSWHC9A.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdatomic-2FYUT13MEI30IZ2J4WM8M9W08.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdatomic-2FYUT13MEI30IZ2J4WM8M9W08.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_inttypes-S0SNCAUOK87XBZH68OU2V4L9.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_inttypes-S0SNCAUOK87XBZH68OU2V4L9.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdint-EJ3N0ZBI4HKIKEOQR8ZIAJNLH.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdint-EJ3N0ZBI4HKIKEOQR8ZIAJNLH.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_locale-6V2UFKW8WKS27LFDFD26WKMNX.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_locale-6V2UFKW8WKS27LFDFD26WKMNX.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_complex-7ZAQXR1UJHRWBJZJ7NRRRQK7S.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_complex-7ZAQXR1UJHRWBJZJ7NRRRQK7S.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_assert-H6ZYSKR8PF6H3LOU2RGOLUM9.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_assert-H6ZYSKR8PF6H3LOU2RGOLUM9.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_errno-5KCRK6U56TA97ZZV3FRQI48TY.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_errno-5KCRK6U56TA97ZZV3FRQI48TY.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-ALYW7UI819VPR4LZDCSLKYFWM.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-ALYW7UI819VPR4LZDCSLKYFWM.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/xlocale-A86YWRFQIOIBXIBF7V7OW0CA4.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/xlocale-A86YWRFQIOIBXIBF7V7OW0CA4.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_types-8FBN8ZIL0LYJY90NU4FDDBOUI.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_types-8FBN8ZIL0LYJY90NU4FDDBOUI.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_limits-9XZEUPTEISEES2CEZ9ZUL0X38.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_limits-9XZEUPTEISEES2CEZ9ZUL0X38.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_locale-31EGIAPMSV0D6Z45TKYF9M77G.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_locale-31EGIAPMSV0D6Z45TKYF9M77G.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_inttypes-1QLGW3ID09J4OMKS8KWDB1MKC.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_inttypes-1QLGW3ID09J4OMKS8KWDB1MKC.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_inttypes-17IGYG4327284KEC1UKYL8N12.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_inttypes-17IGYG4327284KEC1UKYL8N12.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdatomic-4EUE9WF7OT2WCGFDEDCGZTOMQ.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdatomic-4EUE9WF7OT2WCGFDEDCGZTOMQ.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_limits-92N4HS2SOPT4LUDKZEKQHYYOB.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_limits-92N4HS2SOPT4LUDKZEKQHYYOB.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/xlocale-7ON8TJOJ3BHW5RO9QNIMFJ82.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/xlocale-7ON8TJOJ3BHW5RO9QNIMFJ82.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_inttypes-8BYU8B2JCXL0YGA3GOLEX13PP.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_inttypes-8BYU8B2JCXL0YGA3GOLEX13PP.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/uuid-CLTWK1W7BFFN4YM84H0N9EI1J.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/uuid-CLTWK1W7BFFN4YM84H0N9EI1J.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_resource-AS41OT7FYH8RILM7MUER7KKXU.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_resource-AS41OT7FYH8RILM7MUER7KKXU.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_string-3LZR71OPYCMH2XAUJPLTCRX6S.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_string-3LZR71OPYCMH2XAUJPLTCRX6S.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_time-B37KBNNRT7QW8CZ28OQTGOA6N.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_time-B37KBNNRT7QW8CZ28OQTGOA6N.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_signal-44Z3EQCFONHKGRV7RYKQV0KAX.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_signal-44Z3EQCFONHKGRV7RYKQV0KAX.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/nl_types-8EZEQW59WHUUZJGQONCS2SI31.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/nl_types-8EZEQW59WHUUZJGQONCS2SI31.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_math-AM3KTOPZ4ICTWMVXYN2AFURXA.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_math-AM3KTOPZ4ICTWMVXYN2AFURXA.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/gethostuuid-DMBERTJCUUWA4C78I54N11WK1.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/gethostuuid-DMBERTJCUUWA4C78I54N11WK1.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_time-17C6ZO3M2UCW2Z521ANLXACKS.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_time-17C6ZO3M2UCW2Z521ANLXACKS.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_wait-YMZ3OFNAH34FLDBD6KC5PM5I.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_wait-YMZ3OFNAH34FLDBD6KC5PM5I.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_select-DKXUFBO8FQ35AGT0BYUCZ823F.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_select-DKXUFBO8FQ35AGT0BYUCZ823F.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/pthread-26FHLCZYE84UUEHWQZUM10K8Y.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/pthread-26FHLCZYE84UUEHWQZUM10K8Y.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/runetype-C5DS220GNM6Z34ZY5S0OEQ6EA.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/runetype-C5DS220GNM6Z34ZY5S0OEQ6EA.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/__wctype-BKCCS7CDTFR0DKAZF5C5UU4XM.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/__wctype-BKCCS7CDTFR0DKAZF5C5UU4XM.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_tgmath-7UD5W0IQ9ZPOVEKEQ4NM14ABE.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_tgmath-7UD5W0IQ9ZPOVEKEQ4NM14ABE.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_sys_select-D7NNBZQDAOL0DQ7UVLLXZEK8V.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_sys_select-D7NNBZQDAOL0DQ7UVLLXZEK8V.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/alloca-6COPL5KWBGCUWBELOPPR2VMIW.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/alloca-6COPL5KWBGCUWBELOPPR2VMIW.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_ctype-2517PXSX9E7WFK5785OOA1BAO.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_ctype-2517PXSX9E7WFK5785OOA1BAO.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wctype-1SS6LZU9MFXMN3EN05YIMJL4R.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wctype-1SS6LZU9MFXMN3EN05YIMJL4R.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdlib-9E7QPPGL72X2GM86DIAEWU2PF.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdlib-9E7QPPGL72X2GM86DIAEWU2PF.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_types-DS7JKE9LAJYO38B34N055GH7O.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_types-DS7JKE9LAJYO38B34N055GH7O.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_tgmath-A07I70A2HB8NZZ9WW3IHAZSBF.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_tgmath-A07I70A2HB8NZZ9WW3IHAZSBF.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/__wctype-CB9SLSIUKN1PU9BW2NUK3LV3M.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/__wctype-CB9SLSIUKN1PU9BW2NUK3LV3M.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_setjmp-23PRVQVGP3HNSN8DJA6GA7OFC.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_setjmp-23PRVQVGP3HNSN8DJA6GA7OFC.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_limits-ADQQ4F04UBU9J3Y4K22QSF771.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_limits-ADQQ4F04UBU9J3Y4K22QSF771.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/uuid-E8P0S4YG3SZJ42STFT0QM343L.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/uuid-E8P0S4YG3SZJ42STFT0QM343L.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_resource-1MS6LWEPXC1657NPSDYFLT53W.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_resource-1MS6LWEPXC1657NPSDYFLT53W.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdio-EF6P071L560IHVTZ084F02WZR.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdio-EF6P071L560IHVTZ084F02WZR.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/nl_types-CXXTYALRLMGZ6GRSSWW2TTIDB.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/nl_types-CXXTYALRLMGZ6GRSSWW2TTIDB.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_signal-EYVQ7LERZJ6UDA2W497Y18BKS.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_signal-EYVQ7LERZJ6UDA2W497Y18BKS.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_time-4IA64T10GHTJFKA68TEQ4R1M2.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_time-4IA64T10GHTJFKA68TEQ4R1M2.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_string-D2ORXZQTYGDNVV35TDKE7AHKK.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_string-D2ORXZQTYGDNVV35TDKE7AHKK.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wctype-5BFC600R1P7VBNQDFAB2QZIHE.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wctype-5BFC600R1P7VBNQDFAB2QZIHE.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_wait-9TV7LHT8UJBLHQWST43DS68GV.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_wait-9TV7LHT8UJBLHQWST43DS68GV.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/pthread-1TUV6N9EY1S73ITJLYOKIG068.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/pthread-1TUV6N9EY1S73ITJLYOKIG068.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_select-620ZZCO6GRF8DRRDZ386VSIXZ.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_select-620ZZCO6GRF8DRRDZ386VSIXZ.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/gethostuuid-7VL28NH1A11CKUNH51KHXS72A.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/gethostuuid-7VL28NH1A11CKUNH51KHXS72A.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdlib-Q5U8BQA2E95RVA3R3X5MV0T0.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdlib-Q5U8BQA2E95RVA3R3X5MV0T0.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wchar-57QRJ5U9XF4HJC6838KHRRH9Q.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wchar-57QRJ5U9XF4HJC6838KHRRH9Q.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_complex-66AMTHC956R50K80NTTJHVTIZ.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_complex-66AMTHC956R50K80NTTJHVTIZ.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdio-C851HEECYRD859GP4WNOCRZN1.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdio-C851HEECYRD859GP4WNOCRZN1.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/unistd-8E5Q45GRMQ6OQIR7ZPK2XN3LV.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/unistd-8E5Q45GRMQ6OQIR7ZPK2XN3LV.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_tgmath-9XV4BOPLZS7O49N8O8Z0EROIU.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_tgmath-9XV4BOPLZS7O49N8O8Z0EROIU.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/unistd-2CPGHEO1IABAPT4TVGY3MPQNV.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/unistd-2CPGHEO1IABAPT4TVGY3MPQNV.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wchar-29OE301UF2NBS6MKSG0IECY9C.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wchar-29OE301UF2NBS6MKSG0IECY9C.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_tgmath-2FTZSQ2IVVC1BOJHUYSYC9ZW2.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_tgmath-2FTZSQ2IVVC1BOJHUYSYC9ZW2.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Darwin-BCH3J74K6JHVDNMNSRRONOAQ.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Darwin-BCH3J74K6JHVDNMNSRRONOAQ.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Darwin-79H59QPIMD4AN6OJG7ME7KVR7.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Darwin-79H59QPIMD4AN6OJG7ME7KVR7.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ObjectiveC-6HTA825RTHIUP8YJCO1W7VJW5.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ObjectiveC-6HTA825RTHIUP8YJCO1W7VJW5.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ObjectiveC-AUXK12VO7F7N4246WD99AOM9X.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ObjectiveC-AUXK12VO7F7N4246WD99AOM9X.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_object-49HJK4R2MQ68K73H6KOXSLTV3.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_object-49HJK4R2MQ68K73H6KOXSLTV3.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_object-80IXQCLBGII3CZ8S9IJDP8QHN.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_object-80IXQCLBGII3CZ8S9IJDP8QHN.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_workgroup-B25OY5OY2D7WE0629BY7X7Q3N.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_workgroup-B25OY5OY2D7WE0629BY7X7Q3N.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_workgroup-AAF0RGT6G3NM53C4D63REHNLR.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_workgroup-AAF0RGT6G3NM53C4D63REHNLR.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Dispatch-A3OQBE6RXGCE92XXL9ZO2K0JK.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Dispatch-A3OQBE6RXGCE92XXL9ZO2K0JK.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Dispatch-7ZJCNJ84SXPUJ3JTTIWO7UJ6I.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Dispatch-7ZJCNJ84SXPUJ3JTTIWO7UJ6I.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/XPC-7QHPX6RTUQIDO0T6GK3JI3JQV.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/XPC-7QHPX6RTUQIDO0T6GK3JI3JQV.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-6OMW2W0SK7B7QAPEJ83VT80LX.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-6OMW2W0SK7B7QAPEJ83VT80LX.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/XPC-9OYAWGK05ZMNIB83TX3NHB3JR.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/XPC-9OYAWGK05ZMNIB83TX3NHB3JR.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-C6MIPLSGEXLRUEHYFSJ8VVH96.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-C6MIPLSGEXLRUEHYFSJ8VVH96.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-7ZS8QFA1DHOVXSA5GE6REAIGE.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-7ZS8QFA1DHOVXSA5GE6REAIGE.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-67Q9J1TYZKMPW1NFB1FZP74II.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-67Q9J1TYZKMPW1NFB1FZP74II.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-9YXM631QXOJX0ZULY1MMWJJLT.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-9YXM631QXOJX0ZULY1MMWJJLT.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-AOD6UXWPXUREDRLQ5IYW7JO20.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-AOD6UXWPXUREDRLQ5IYW7JO20.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-7GCTT3MFG05GLLLO6JFG23CM8.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-7GCTT3MFG05GLLLO6JFG23CM8.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-83N3D189EVN0A1GCUGOLK9OQ2.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-83N3D189EVN0A1GCUGOLK9OQ2.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-U9XPEFNJ7XNUBEGHGHK9DYN7.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-U9XPEFNJ7XNUBEGHGHK9DYN7.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-59FKTPSR46KCA312I1H4HQD1H.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-59FKTPSR46KCA312I1H4HQD1H.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ImageIO-809HPKE097V05JUKLOIRRLDFE.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ImageIO-809HPKE097V05JUKLOIRRLDFE.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-4JSD4UOMXPIZFNCSL9ALXIQ34.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-4JSD4UOMXPIZFNCSL9ALXIQ34.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ImageIO-BNXGX32S9IIJ7MMFU9XSSFNGX.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ImageIO-BNXGX32S9IIJ7MMFU9XSSFNGX.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-46F54L7GXVA5JSGG4YX2ILL3V.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-46F54L7GXVA5JSGG4YX2ILL3V.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/FileProvider-ALOR7ZXR1INI3RL1RUXLI1Z45.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/FileProvider-ALOR7ZXR1INI3RL1RUXLI1Z45.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/OpenGLES-44UH7AC8462949O0SQIAG2GFR.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/OpenGLES-44UH7AC8462949O0SQIAG2GFR.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOSurface-A5YNLVFRI315S18UQI96CYAUV.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOSurface-A5YNLVFRI315S18UQI96CYAUV.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Symbols-5GKZKOZVPX4DLHXZ1WQFZ1NGD.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Symbols-5GKZKOZVPX4DLHXZ1WQFZ1NGD.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/FileProvider-CHM7E1ADC6QQEWFHJ6GOA745U.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/FileProvider-CHM7E1ADC6QQEWFHJ6GOA745U.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Metal-3PFLZ75RYG24B0RBUG0DGTZW4.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Metal-3PFLZ75RYG24B0RBUG0DGTZW4.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/OpenGLES-8QH4LQPHW924TH9CT351362AI.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/OpenGLES-8QH4LQPHW924TH9CT351362AI.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOSurface-1FS25DYS3V5IOH5QS09E1NA3L.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOSurface-1FS25DYS3V5IOH5QS09E1NA3L.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/UserNotifications-6G1869QO6TIMMSPQMKS7868ED.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/UserNotifications-6G1869QO6TIMMSPQMKS7868ED.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/UserNotifications-9KT7VER2MZYT4B9UWBM183UZD.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/UserNotifications-9KT7VER2MZYT4B9UWBM183UZD.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Metal-A6R54CT9V7MX4MXAVFGAQZCBI.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Metal-A6R54CT9V7MX4MXAVFGAQZCBI.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Symbols-3307FHV95HBZ9ZJTGN8JPQIVI.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Symbols-3307FHV95HBZ9ZJTGN8JPQIVI.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreVideo-BTTJL3R1LFNGPGKDJNH3JCN9V.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreVideo-BTTJL3R1LFNGPGKDJNH3JCN9V.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/QuartzCore-77JO7XFB4PVKU8M24OTFWVN1H.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/QuartzCore-77JO7XFB4PVKU8M24OTFWVN1H.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreImage-5GNCYF4R9EQ34LLZJ1WO7PE35.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreImage-5GNCYF4R9EQ34LLZJ1WO7PE35.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreVideo-QKHNZJ3WGC11LX5B5L8BJR44.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreVideo-QKHNZJ3WGC11LX5B5L8BJR44.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/QuartzCore-9KD1PWXY2VV6JXNH81TKESGNK.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/QuartzCore-9KD1PWXY2VV6JXNH81TKESGNK.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreImage-17AZYOLSGCHW9U1TNP24U2NHJ.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreImage-17AZYOLSGCHW9U1TNP24U2NHJ.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/UIKit-668LN8ZN33WKXCFR1LHI0V271.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/UIKit-668LN8ZN33WKXCFR1LHI0V271.scan
+
+PrecompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/UIKit-3LL1P6AA4W0Y3UC2Y1RV44DWP.scan
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    builtin-precompileModule /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/UIKit-3LL1P6AA4W0Y3UC2Y1RV44DWP.scan
+
+CompileC /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIBridge.o /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/MeUIBridge.m normal x86_64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    
+    Using response file: /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Index.noindex/DataStore @/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIBridge.d --serialize-diagnostics /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIBridge.dia -c /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/MeUIBridge.m -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIBridge.o -index-unit-output-path /MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIBridge.o
+
+CompileC /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/main.o /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/main.m normal x86_64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    
+    Using response file: /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Index.noindex/DataStore @/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/main.d --serialize-diagnostics /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/main.dia -c /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/main.m -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/main.o -index-unit-output-path /MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/main.o
+
+CompileC /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/main.o /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/main.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    
+    Using response file: /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Index.noindex/DataStore @/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/main.d --serialize-diagnostics /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/main.dia -c /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/main.m -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/main.o -index-unit-output-path /MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/main.o
+
+CompileC /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIBridge.o /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/MeUIBridge.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    
+    Using response file: /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Index.noindex/DataStore @/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIBridge.d --serialize-diagnostics /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIBridge.dia -c /Users/runner/work/meui-ios/meui-ios/host/MeUIHost/MeUIBridge.m -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIBridge.o -index-unit-output-path /MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIBridge.o
+
+Ld /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/Binary/MeUIHost.debug.dylib normal arm64 (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator -L/Users/runner/work/meui-ios/meui-ios/host/build -F/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/meui-ios/meui-ios/host/Frameworks -FFrameworks -filelist /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIHost.LinkFileList -install_name @rpath/MeUIHost.debug.dylib -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIHost_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/MeUIHost_dependency_info.dat -fobjc-arc -fobjc-link-runtime /Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a -framework SDL3 -framework Security -lc++ -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -framework SDL3 -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/arm64/Binary/MeUIHost.debug.dylib
+
+Ld /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/Binary/MeUIHost.debug.dylib normal x86_64 (in target 'MeUIHost' from project 'MeUIHost')
+    cd /Users/runner/work/meui-ios/meui-ios/host
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator -L/Users/runner/work/meui-ios/meui-ios/host/build -F/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/meui-ios/meui-ios/host/Frameworks -FFrameworks -filelist /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIHost.LinkFileList -install_name @rpath/MeUIHost.debug.dylib -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIHost_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/MeUIHost_dependency_info.dat -fobjc-arc -fobjc-link-runtime /Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a -framework SDL3 -framework Security -lc++ -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -framework SDL3 -o /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/Binary/MeUIHost.debug.dylib
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000041.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000040.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000039.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000038.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000037.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000036.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000035.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000034.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000033.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000032.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000031.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000030.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000029.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000028.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000027.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000026.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000025.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000024.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000023.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000022.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000021.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000020.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000019.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000018.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000017.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000016.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000015.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000014.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000013.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000012.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000011.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000010.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000009.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000008.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000007.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000006.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000005.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000004.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000003.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000002.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000001.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(000000.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/libmeui.a(go.o)': found architecture 'arm64', required architecture 'x86_64'
+ld: warning: ignoring file '/Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Products/Debug-iphonesimulator/SDL3.framework/SDL3': found architecture 'arm64', required architecture 'x86_64'
+Undefined symbols for architecture x86_64:
+  "_SDL_RunApp", referenced from:
+      _main in main.o
+      _SDL_main in main.o
+  "_meui_main", referenced from:
+      _SDL_main in main.o
+ld: symbol(s) not found for architecture x86_64
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+
+note: Run script build phase 'Build Go archive' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'MeUIHost' from project 'MeUIHost')
+note: '/Users/runner/work/meui-ios/meui-ios/host/Frameworks/SDL3.xcframework' is missing architecture(s) required by this target (x86_64), but may still be link-compatible. (in target 'MeUIHost' from project 'MeUIHost')
+note: '/Users/runner/work/meui-ios/meui-ios/host/Frameworks/SDL3.xcframework' is missing architecture(s) required by this target (x86_64), but may still be link-compatible. (in target 'MeUIHost' from project 'MeUIHost')
+** BUILD FAILED **
+
+
+The following build commands failed:
+	Ld /Users/runner/work/meui-ios/meui-ios/host/build/DerivedData/Build/Intermediates.noindex/MeUIHost.build/Debug-iphonesimulator/MeUIHost.build/Objects-normal/x86_64/Binary/MeUIHost.debug.dylib normal x86_64 (in target 'MeUIHost' from project 'MeUIHost')
+	Building project MeUIHost with scheme MeUIHost and configuration Debug
+(2 failures)
