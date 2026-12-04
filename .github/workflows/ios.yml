@@ -69,7 +69,7 @@ jobs:
         run: |
           set -eux
           cd host
-          xcodebuild -project MeUIHost.xcodeproj -scheme MeUIHost -sdk iphonesimulator -configuration Debug -destination 'generic/platform=iOS Simulator' -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO build
+          xcodebuild -project MeUIHost.xcodeproj -scheme MeUIHost -sdk iphonesimulator -configuration Debug -destination 'generic/platform=iOS Simulator' -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO build 2>&1 | tee ../simulator-build.log
       - name: Launch simulator app
         run: |
           set -eux
@@ -85,7 +85,8 @@ jobs:
       - name: Publish failure log
         if: failure()
         run: |
-          if [ -f ci.log ] || [ -f runtime-sim.log ]; then
+          if [ -f ci.log ] || [ -f runtime-sim.log ] || [ -f simulator-build.log ]; then
+            cat simulator-build.log >> ci.log 2>/dev/null || true
             cat runtime-sim.log >> ci.log 2>/dev/null || true
             git config user.name "CI"
             git config user.email "ci@localhost"
