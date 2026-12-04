@@ -65,10 +65,28 @@ jobs:
           cd host
           xcodegen generate
           xcodebuild -project MeUIHost.xcodeproj -scheme MeUIHost -sdk iphoneos -configuration Release CODE_SIGNING_ALLOWED=NO build
+      - name: Build simulator app
+        run: |
+          set -eux
+          cd host
+          xcodebuild -project MeUIHost.xcodeproj -scheme MeUIHost -sdk iphonesimulator -configuration Debug -destination 'generic/platform=iOS Simulator' -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO build
+      - name: Launch simulator app
+        run: |
+          set -eux
+          DEVICE="$(xcrun simctl list devices available | grep -m1 'iPhone' | sed -E 's/.*\(([0-9A-F-]+)\).*/\1/')"
+          echo "DEVICE=$DEVICE"
+          xcrun simctl boot "$DEVICE" || true
+          xcrun simctl bootstatus "$DEVICE" -b
+          xcrun simctl install "$DEVICE" host/build/DerivedData/Build/Products/Debug-iphonesimulator/MeUIHost.app
+          ( xcrun simctl launch --console-pty "$DEVICE" dev.meui.host > runtime-sim.log 2>&1 & echo $! > sim.pid )
+          sleep 12
+          kill "$(cat sim.pid)" 2>/dev/null || true
+          cat runtime-sim.log
       - name: Publish failure log
         if: failure()
         run: |
-          if [ -f ci.log ]; then
+          if [ -f ci.log ] || [ -f runtime-sim.log ]; then
+            cat runtime-sim.log >> ci.log 2>/dev/null || true
             git config user.name "CI"
             git config user.email "ci@localhost"
             git add -f ci.log
