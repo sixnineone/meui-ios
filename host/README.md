@@ -47,3 +47,4 @@ SDL3 xcframework. The app's `main.m` calls `SDL_RunApp` with the Go-exported
 
 Do not advertise iOS device support until the renderer builds and a physical
 device or simulator run is recorded.
+Fri Dec  4 02:43:59 AM SAST 2026
